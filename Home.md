@@ -1,4 +1,4 @@
-### Welcome to the journal-entries-ZackPham21 wiki!
+# Welcome to the journal-entries-ZackPham21 wiki!
 
 ## Python
 
