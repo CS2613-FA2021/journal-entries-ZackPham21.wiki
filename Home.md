@@ -1,4 +1,4 @@
-# Welcome to the journal-entries-ZackPham21 wiki!
+# Welcome to the ZackPham21's Journal wiki!
 
 ## [Python](https://github.com/CS2613-FA2021/journal-entries-ZackPham21/wiki/Python)
 
