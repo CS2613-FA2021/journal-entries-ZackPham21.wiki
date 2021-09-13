@@ -1,9 +1,9 @@
-Welcome to the journal-entries-ZackPham21 wiki!
+### Welcome to the journal-entries-ZackPham21 wiki!
 
-Python
+## Python
 
-JavaScript
+## JavaScript
 
-Racket
+## Racket
 
-Matlab/Octave
+## Matlab/Octave
