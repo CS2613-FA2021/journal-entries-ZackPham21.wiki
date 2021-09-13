@@ -6,4 +6,4 @@
 
 ## [Racket](https://github.com/CS2613-FA2021/journal-entries-ZackPham21/wiki/Racket)
 
-## Matlab/Octave
+## [Matlab/Octave](https://github.com/CS2613-FA2021/journal-entries-ZackPham21/wiki/Matlab-Octave)
