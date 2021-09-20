@@ -5,3 +5,6 @@ https://stackoverflow.com/questions/60208/replacements-for-switch-statement-in-p
 https://www.geeksforgeeks.org/taking-input-in-python/
 
 https://realpython.com/python3-object-oriented-programming/#dog-park-example
+
+# Introduction
+Python is an object-oriented, high-level language that is simple to use but also very powerful.
