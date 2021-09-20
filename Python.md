@@ -5,3 +5,5 @@ https://stackoverflow.com/questions/13463556/round-an-answer-to-2-decimal-places
 https://stackoverflow.com/questions/60208/replacements-for-switch-statement-in-python
 
 https://www.geeksforgeeks.org/taking-input-in-python/
+
+https://realpython.com/python3-object-oriented-programming/#dog-park-example
