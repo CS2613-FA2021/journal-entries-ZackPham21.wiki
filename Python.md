@@ -7,3 +7,5 @@ https://stackoverflow.com/questions/60208/replacements-for-switch-statement-in-p
 https://www.geeksforgeeks.org/taking-input-in-python/
 
 https://realpython.com/python3-object-oriented-programming/#dog-park-example
+
+https://www.kite.com/python/answers/how-to-format-currency-in-python
