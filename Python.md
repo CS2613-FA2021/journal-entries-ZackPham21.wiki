@@ -15,6 +15,7 @@ Unlike other popular computer languages, Python does not use curly brackets but 
 Another interesting fact about Python is that it does not require coders to declare variable types. 
 
 
+
 ## Data Structures and Libraries
 
 
