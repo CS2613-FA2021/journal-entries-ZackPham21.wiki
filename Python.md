@@ -39,7 +39,8 @@ public class Main {
   }
 }
 ```
-
+Inheritance
+Inheritance allows a child class to have all methods and properties from 
 ## Data Structures and Libraries
 
 Array is not supported in Python but an array in Python is actually a list because it does have Python Lists function. Also, we do not need to declare a maximum size of the array because they are dynamic arrays so technically it can be infinite. [Source](https://www.w3schools.com/python/python_arrays.asp)
