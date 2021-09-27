@@ -16,13 +16,14 @@ Python is an object-oriented, high-level language that is simple to use but also
 ## Syntax and semantics
 Unlike other popular computer languages, Python does not use curly brackets but instead requires programmers to use proper indentation. Moreover, the language does not use semicolons but uses a new line as its indication of where the line of codes ends. As a result of these syntaxes, some might find it hard because the code might not function properly just because of faulty indentation of a line of codes. From my experience, I prefer Python's syntax more because I can worry less about remembering to put semicolons and curly brackets in proper places.
 
-Another interesting fact about Python is that it does not require coders to declare variable types. 
+Another interesting fact about Python is that it does not require coders to declare variable types. As the result, it is a lot easier to declare a variable since you don't need to remember which type of data type the variable is. 
+Example of Python code
 ```python
 cat = "I'm a cat"
 dog = 1
 cow = True
 ```
-Example of Python and example of Java language below.
+Example of Java language
 ```Java
 String cat = "I'm a cat";
 int dog = 1;
