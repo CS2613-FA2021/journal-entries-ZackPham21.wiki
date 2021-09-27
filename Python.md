@@ -24,13 +24,33 @@ cat = "I'm a cat"
 dog = 1
 cow = True
 ```
-Example of Java language
+Compare the above code with this example of Java code
 ```Java
 String cat = "I'm a cat";
 int dog = 1;
 bool cow = true;
 ```
 
+Python uses colon at the end of the class declaration, methods, and more. It is totally different from other languages like Java where they will use curly brackets to indicate an indented block of code.
+
+Example of Python code
+```Python
+class BigDog(Dog.Dog):
+    def __init__(self,name,weight,days,age):
+
+    def costBig(self):
+```
+Compare the above code with this example of Java code
+```Java
+public class Main {
+  public static void main(String[] args) {
+  	System.out.println("Hello, World!"); 
+  }
+  public String toString() {
+    return "Hello, World"
+  }
+}
+```
 
 ## Data Structures and Libraries
 
