@@ -19,7 +19,7 @@ int dog = 1;
 bool cow = true;
 ```
 
-Python uses colon at the end of the class declaration, methods, and more. It is totally different from other languages like Java where they will use curly brackets to indicate an indented block of code. [Source](https://www.w3schools.com/python/python_arrays.asp)
+Python uses colon at the end of the class declaration, methods, and more. It is totally different from other languages like Java where they will use curly brackets to indicate an indented block of code. 
 
 Example of Python code
 ```Python
@@ -42,7 +42,7 @@ public class Main {
 
 ## Data Structures and Libraries
 
-Array is not supported in Python but an array in Python is actually a list because it does have Python Lists function. Also, we do not need to declare a maximum size of the array because they are dynamic arrays so technically it can be infinite.
+Array is not supported in Python but an array in Python is actually a list because it does have Python Lists function. Also, we do not need to declare a maximum size of the array because they are dynamic arrays so technically it can be infinite. [Source](https://www.w3schools.com/python/python_arrays.asp)
 
 Example of Python code
 ```python
