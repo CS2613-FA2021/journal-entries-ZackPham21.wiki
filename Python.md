@@ -43,7 +43,7 @@ public class Main {
 }
 ```
 ### Inheritance
-Inheritance allows a child class to have all methods and properties from the parent class(es)
+Inheritance allows a child class to have all methods and properties from the parent class(es). [Source](https://www.w3schools.com/python/python_inheritance.asp).
 
 Example in Python:
 ```Python
@@ -94,3 +94,5 @@ https://www.w3schools.com/python/ref_string_split.asp
 https://www.w3schools.com/python/python_regex.asp
 
 https://www.w3schools.com/python/python_arrays.asp
+
+https://www.w3schools.com/python/python_inheritance.asp
