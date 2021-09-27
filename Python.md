@@ -1,15 +1,3 @@
-https://www.w3schools.com/python/python_inheritance.asp
-
-https://stackoverflow.com/questions/60208/replacements-for-switch-statement-in-python
-
-https://www.geeksforgeeks.org/taking-input-in-python/
-
-https://realpython.com/python3-object-oriented-programming/#dog-park-example
-
-https://www.w3schools.com/python/ref_string_split.asp
-
-https://www.w3schools.com/python/python_regex.asp
-
 # Introduction
 Python is an object-oriented, high-level language that is simple to use but also very powerful.
 
@@ -31,7 +19,7 @@ int dog = 1;
 bool cow = true;
 ```
 
-Python uses colon at the end of the class declaration, methods, and more. It is totally different from other languages like Java where they will use curly brackets to indicate an indented block of code.
+Python uses colon at the end of the class declaration, methods, and more. It is totally different from other languages like Java where they will use curly brackets to indicate an indented block of code. [Source](https://www.w3schools.com/python/python_arrays.asp)
 
 Example of Python code
 ```Python
@@ -54,9 +42,33 @@ public class Main {
 
 ## Data Structures and Libraries
 
+Array is not supported in Python but an array in Python is actually a list because it does have Python Lists function. Also, we do not need to declare a maximum size of the array because they are dynamic arrays so technically it can be infinite.
+
+Example of Python code
+```python
+dogList = []
+#or
+dogList = [10]
+```
+
+
 
 ## Supported Paradigms
 
 
 ## Under the Hood
+
+## Reference pages
+
+https://www.w3schools.com/python/python_inheritance.asp
+
+https://stackoverflow.com/questions/60208/replacements-for-switch-statement-in-python
+
+https://www.geeksforgeeks.org/taking-input-in-python/
+
+https://realpython.com/python3-object-oriented-programming/#dog-park-example
+
+https://www.w3schools.com/python/ref_string_split.asp
+
+https://www.w3schools.com/python/python_regex.asp
 
