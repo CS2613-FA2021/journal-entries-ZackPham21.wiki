@@ -4,31 +4,34 @@ Python is an object-oriented, high-level language that is simple to use but also
 ## Syntax and semantics
 Unlike other popular computer languages, Python does not use curly brackets but instead requires programmers to use proper indentation. Moreover, the language does not use semicolons but uses a new line as its indication of where the line of codes ends. As a result of these syntaxes, some might find it hard because the code might not function properly just because of faulty indentation of a line of codes. From my experience, I prefer Python's syntax more because I can worry less about remembering to put semicolons and curly brackets in proper places.
 
+### Variable Types
+
 Another interesting fact about Python is that it does not require coders to declare variable types. As the result, it is a lot easier to declare a variable since you don't need to remember which type of data type the variable is. 
 
-Example of Python code
+Example in Python:
 ```python
 cat = "I'm a cat"
 dog = 1
 cow = True
 ```
-Compare the above code with this example of Java code
+Compare the above code with this example in Java 
 ```Java
 String cat = "I'm a cat";
 int dog = 1;
 bool cow = true;
 ```
 
+### Colon usage
 Python uses colon at the end of the class declaration, methods, and more. It is totally different from other languages like Java where they will use curly brackets to indicate an indented block of code. 
 
-Example of Python code
+Example in Python:
 ```Python
 class BigDog(Dog.Dog):
     def __init__(self,name,weight,days,age):
 
     def costBig(self):
 ```
-Compare the above code with this example of Java code
+Compare the above code with this example in Java 
 ```Java
 public class Main {
   public static void main(String[] args) {
@@ -39,13 +42,30 @@ public class Main {
   }
 }
 ```
-Inheritance
-Inheritance allows a child class to have all methods and properties from 
-## Data Structures and Libraries
+### Inheritance
+Inheritance allows a child class to have all methods and properties from the parent class(es)
 
+Example in Python:
+```Python
+#welcome.py
+class welcome:
+    def ___init___ (self, phrase):
+        self.phrase = phrase;
+```
+```Python
+#childClass.py
+import welcome
+class childClass(welcome.welcome):
+    def __init__(self,phrase):
+        super().__init__(phrase)
+## Data Structures and Libraries
+```
+From the above example, to be able to use any method from welcome.py, childClass.py needs to import welcome class. childClass also need to write welcome.welcome in its class parameter. Only then, it will be able to use welcome's constructor to construct itself.
+
+### Array
 Array is not supported in Python but an array in Python is actually a list because it does have Python Lists function. Also, we do not need to declare a maximum size of the array because they are dynamic arrays so technically it can be infinite. [Source](https://www.w3schools.com/python/python_arrays.asp)
 
-Example of Python code
+Example in Python:
 ```python
 dogList = []
 #or
