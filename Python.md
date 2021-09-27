@@ -72,3 +72,4 @@ https://www.w3schools.com/python/ref_string_split.asp
 
 https://www.w3schools.com/python/python_regex.asp
 
+https://www.w3schools.com/python/python_arrays.asp
