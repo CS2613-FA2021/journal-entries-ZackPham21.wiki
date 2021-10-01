@@ -98,3 +98,5 @@ https://www.w3schools.com/python/python_arrays.asp
 https://www.w3schools.com/python/python_inheritance.asp
 
 https://stackoverflow.com/questions/26588327/how-do-you-split-string-into-words-and-special-characters-in-python
+
+https://www.w3schools.com/python/ref_func_isinstance.asp
