@@ -42,7 +42,7 @@ public class Main {
   }
 }
 ```
-**# Data Structures and Libraries**
+# **Data Structures and Libraries**
 
 ### Inheritance
 Inheritance allows a child class to have all methods and properties from the parent class(es). [Source](https://www.w3schools.com/python/python_inheritance.asp).
