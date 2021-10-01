@@ -1,7 +1,7 @@
 # Introduction
 Python is an object-oriented, high-level language that is simple to use but also very powerful.
 
-**## Syntax and semantics**
+## **Syntax and semantics**
 Unlike other popular computer languages, Python does not use curly brackets but instead requires programmers to use proper indentation. Moreover, the language does not use semicolons but uses a new line as its indication of where the line of codes ends. As a result of these syntaxes, some might find it hard because the code might not function properly just because of faulty indentation of a line of codes. From my experience, I prefer Python's syntax more because I can worry less about remembering to put semicolons and curly brackets in proper places.
 
 ### Variable Types
