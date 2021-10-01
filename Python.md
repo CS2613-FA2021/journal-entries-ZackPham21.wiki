@@ -1,7 +1,7 @@
 # Introduction
 Python is an object-oriented, high-level language that is simple to use but also very powerful.
 
-## Syntax and semantics
+**## Syntax and semantics**
 Unlike other popular computer languages, Python does not use curly brackets but instead requires programmers to use proper indentation. Moreover, the language does not use semicolons but uses a new line as its indication of where the line of codes ends. As a result of these syntaxes, some might find it hard because the code might not function properly just because of faulty indentation of a line of codes. From my experience, I prefer Python's syntax more because I can worry less about remembering to put semicolons and curly brackets in proper places.
 
 ### Variable Types
@@ -42,6 +42,8 @@ public class Main {
   }
 }
 ```
+**# Data Structures and Libraries**
+
 ### Inheritance
 Inheritance allows a child class to have all methods and properties from the parent class(es). [Source](https://www.w3schools.com/python/python_inheritance.asp).
 
@@ -58,7 +60,6 @@ import welcome
 class childClass(welcome.welcome):
     def __init__(self,phrase):
         super().__init__(phrase)
-## Data Structures and Libraries
 ```
 From the above example, to be able to use any method from welcome.py, childClass.py needs to import welcome class. childClass also need to write welcome.welcome in its class parameter. Only then, it will be able to use welcome's constructor to construct itself.
 
