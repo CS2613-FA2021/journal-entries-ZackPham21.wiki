@@ -42,6 +42,26 @@ public class Main {
   }
 }
 ```
+### Not usage
+
+Instead of using (!) for not, in Python, we can just simply write the word not.
+```python
+a = False
+if not a:
+    print ("a is False")
+else:
+    print ("a is True")
+```
+And usage
+
+Instead of using (&&) for and, in Python, we can just simply write the word and.
+```python
+a = False
+b = True
+print (a and b)
+```
+
+
 # **Data Structures and Libraries**
 
 ### Inheritance
@@ -72,15 +92,38 @@ dogList = []
 #or
 dogList = [10]
 ```
+### Pytest
+PyTest is a testing framework that allows users to write test codes using Python programming language.
+```python
+def inc(x):
+    return x + 1
 
 
+def test_answer():
+    assert inc(3) == 5
+```
 
-## Supported Paradigms
+### Regular Expression Operator a.k.a. re
+A regular expression (or RE) specifies a set of strings that matches it; the functions in this module let you check if a particular string matches a given regular expression. [Source](https://docs.python.org/3/library/re.html)
 
+## **Supported Paradigms**
+Python supports multiple programming paradigms including object-oriented programming, functional programming, procedural programming, and imperative programming.
 
+### Object-oriented programming
+It allows programmers to model real-world objects and their relationships. It supports single and multiple inheritances. Instead of functions, classes have methods associated with them that can access and modify their attributes. Moreover, all constructors have the name __init___.
+
+### Functional programming
+Python does not support traditional functional programming since it is possible to maintain the state and create side effects.
+### Procedural programming
+Procedural programming simply contains a series of computational steps to be carried out. Any given procedure might be called at any point during a program's execution, including by other procedures or itself. [Source](https://en.wikipedia.org/wiki/Procedural_programming)
+### Imperative programming
+Imperative programming is any code that specifies the steps that the computer must take to accomplish the goal. 
 ## Under the Hood
+Python is an interpreted language. Its platform is independent. Python is a dynamic type in which the interpreter checks the validity of variables typed and operations performed. As the result, Python is slower than statically typed languages or compiled languages.
 
-## Reference pages
+Python is a very high-level language and so it utilizes Python bytecodes instead of being compiled to machine code.
+
+## **Reference pages**
 
 https://www.w3schools.com/python/python_inheritance.asp
 
@@ -101,3 +144,8 @@ https://www.w3schools.com/python/python_inheritance.asp
 https://stackoverflow.com/questions/26588327/how-do-you-split-string-into-words-and-special-characters-in-python
 
 https://www.w3schools.com/python/ref_func_isinstance.asp
+
+https://docs.python.org/3/library/re.html
+
+https://en.wikipedia.org/wiki/Procedural_programming
+
