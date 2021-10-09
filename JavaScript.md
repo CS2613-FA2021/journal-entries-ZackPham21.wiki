@@ -4,4 +4,19 @@ JavaScript is a scripting or programming language that allows you to implement c
 # Syntax and semantics
 ## Variable type
 ### Var 
-Var is a variable that is like a temporary variable in which it can stay
+Var is a variable that is like a temporary variable in which it can stay as a temporary variable and can be redeclared later. It also doesn't have a Block Scope.
+```javascript 
+var cat = "cat";
+```
+### Let 
+Let is a type of variable that once assigned, cannot be redeclared. It has a Block Scope.
+```javascript 
+let dog = "dog";
+```
+### const 
+Const is somewhat similar to final in Java in which the variable won't be able to reassign or modified. It is a type of variable that once assigned, cannot be redeclared. It has a Block Scope.
+```javascript 
+const turtle = "turtle";
+```
+
+
