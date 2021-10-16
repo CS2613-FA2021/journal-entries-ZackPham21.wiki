@@ -48,10 +48,22 @@ let drink = ["Pepsi", "Coca-cola", , "Sprite"];
 ## Semi-colon usage
 In JavaScript, you can use semi-colon just like when you use Java but they are optional. It is there just for simpler and easier readability. It serves no purpose but I think I will still use it since I am very used to include in Java.
 
+## Function
+Javascript allows programmers to define blocks of code, known as functions, that can be called multiple times within a program.
+``` javascript
+function add(sum, num) {
+    return total = sum + num;
+    console.log("The total is " + total);
+}
+
+add (10, 5);
+```
+
 ## Other similarities
-JavaScript and Java have many things alike. For instance, we still use curly braces for code blocks, boolean methods and loops are indicated the same (if, else, while, for).
+JavaScript and Java have many things alike. For instance, we still use curly braces for code blocks, boolean methods and loops are indicated the same (if, else, while, for). The switch-case statement can also be used and is similar to Java.
 
 ```javascript
+//use if-else statement
 let dog = "dog";
 if (dog != "dog") {
      console.log("This is not a dog.");
@@ -60,7 +72,7 @@ else {
      console.log("This is a dog.");
 }
 
-
+//use while-loop
 let cont = 1;
 let repeat = 0;
 while (cont == 1 && repeat <= 5) {
@@ -68,4 +80,20 @@ while (cont == 1 && repeat <= 5) {
      repeat ++;
 }
 
+//use switch-case statement
+switch (choice):
+{
+	case 1:
+		console.log("Good Morning!");
+		break;
+	
+	case 2:
+		console.log("Good Night!");
+		break;
+		
+	...
+	
+	default:
+		console.log("Have a great day!");
+}
 ```
