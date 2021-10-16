@@ -3,6 +3,8 @@ JavaScript is a scripting or programming language that allows you to implement c
 
 # Syntax and semantics
 ## Variable type
+In Javascript, there are only 3 primary primitive data types. These data types are string, boolean, and number. String and boolean are similar data types to other programs but numbers will all kind of numbers so like integers, floating-point numbers, or double numbers and we don't need to declare different variable types for different types of numbers. When writing a string, a double quotation mark (") is the same as a single quotation mark (').
+
 ### var 
 Var is a variable that is like a temporary variable in which it can stay as a temporary variable and can be redeclared later. It also doesn't have a Block Scope. This means that the variable can be accessed anywhere and it is very much similar to a public variable in java.
 ```javascript 
@@ -31,7 +33,7 @@ Similar to Java, you can use // to comment.
 ```
 
 ## Array
-In JavaScript, if you accidentally have two commas in between each element, the program will just assign an undefined value into it.
+In JavaScript, if you accidentally have two commas in between each element, the program will just assign an undefined value to it.
 ```javascript 
 let drink = ["Pepsi", "Coca-cola", , "Sprite"];
 
@@ -41,4 +43,29 @@ let drink = ["Pepsi", "Coca-cola", , "Sprite"];
  *drink[2] = undefined
  *drink[3] = Sprite
  */
+```
+
+## Semi-colon usage
+In JavaScript, you can use semi-colon just like when you use Java but they are optional. It is there just for simpler and easier readability. It serves no purpose but I think I will still use it since I am very used to include in Java.
+
+## Other similarities
+JavaScript and Java have many things alike. For instance, we still use curly braces for code blocks, boolean methods and loops are indicated the same (if, else, while, for).
+
+```javascript
+let dog = "dog";
+if (dog != "dog") {
+     console.log("This is not a dog.");
+}
+else {
+     console.log("This is a dog.");
+}
+
+
+let cont = 1;
+let repeat = 0;
+while (cont == 1 && repeat <= 5) {
+     console.log("Repeat: " + repeat);
+     repeat ++;
+}
+
 ```
