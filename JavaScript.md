@@ -97,3 +97,13 @@ switch (choice):
 		console.log("Have a great day!");
 }
 ```
+
+
+
+
+
+
+
+
+# References:
+https://www.educative.io/edpresso/what-is-a-constructor-in-javascript
