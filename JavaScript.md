@@ -111,3 +111,5 @@ https://www.educative.io/edpresso/what-is-a-constructor-in-javascript
 https://www.w3schools.com/jsref/jsref_push.asp
 
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice
+
+https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing
