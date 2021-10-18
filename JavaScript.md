@@ -107,3 +107,5 @@ switch (choice):
 
 # References:
 https://www.educative.io/edpresso/what-is-a-constructor-in-javascript
+
+https://www.w3schools.com/jsref/jsref_push.asp
