@@ -119,3 +119,7 @@ https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest
 https://www.w3schools.com/js/js_arrow_function.asp
 
 https://www.w3schools.com/jsref/jsref_reduce.asp
+
+https://www.youtube.com/watch?v=PoRJizFvM7s
+
+https://www.youtube.com/watch?v=V_Kr9OSfDeU
