@@ -117,3 +117,5 @@ https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introduci
 https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest
 
 https://www.w3schools.com/js/js_arrow_function.asp
+
+https://www.w3schools.com/jsref/jsref_reduce.asp
