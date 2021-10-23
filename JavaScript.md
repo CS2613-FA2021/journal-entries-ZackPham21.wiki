@@ -120,7 +120,7 @@ x => x * 10;
 JavaScript is a procedural programming language because it is the use of code in a step-wise procedure to develop applications. In another word, the program will execute your code in order. 
 
 # Under the Hood
-As the name 
+As the name suggested, JavaScript is a scripting language. This means that the language isn't compiled but rather it is interpreted.
 # References:
 https://www.educative.io/edpresso/what-is-a-constructor-in-javascript
 
