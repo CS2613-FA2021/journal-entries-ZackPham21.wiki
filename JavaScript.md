@@ -16,7 +16,7 @@ Let is a type of variable that once assigned, cannot be redeclared. It has a Blo
 let dog = "dog";
 ```
 ### const 
-Const is somewhat similar to final in Java in which the variable won't be able to reassign or modified. It is a type of variable that once assigned, cannot be redeclared. It has a Block Scope.
+Const is somewhat similar to final in Java in which the variable won't be able to reassign or modify. It is a type of variable that once assigned, cannot be redeclared. It has a Block Scope.
 ```javascript 
 const turtle = "turtle";
 ```
@@ -46,7 +46,7 @@ let drink = ["Pepsi", "Coca-cola", , "Sprite"];
 ```
 
 ## Semi-colon usage
-In JavaScript, you can use semi-colon just like when you use Java but they are optional. It is there just for simpler and easier readability. It serves no purpose but I think I will still use it since I am very used to include in Java.
+In JavaScript, you can use semi-colon just like when you use Java but they are optional. It is there just for simpler and easier readability. It serves no purpose but I think I will still use it since I am very used to including in Java.
 
 ## Function
 Javascript allows programmers to define blocks of code, known as functions, that can be called multiple times within a program.
@@ -120,7 +120,7 @@ x => x * 10;
 JavaScript is a procedural programming language because it is the use of code in a step-wise procedure to develop applications. In another word, the program will execute your code in order. 
 
 # Under the Hood
-
+As the name 
 # References:
 https://www.educative.io/edpresso/what-is-a-constructor-in-javascript
 
