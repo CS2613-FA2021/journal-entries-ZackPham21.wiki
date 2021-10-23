@@ -20,7 +20,7 @@ Const is somewhat similar to final in Java in which the variable won't be able t
 ```javascript 
 const turtle = "turtle";
 ```
-# Use // to comment
+## Use // to comment
 Similar to Java, you can use // to comment.
 ```javascript
 // a comment
@@ -104,7 +104,7 @@ JavaScript is a multi-paradigm programming language.
 ## Object-oriented programming
 JavaScript is a prototype-based object-oriented language, which means it doesn’t have classes rather it define behaviours using constructor function and then reuses them using the prototype. [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes) has said that "JavaScript classes, introduced in ECMAScript 2015, are primarily syntactical sugar over JavaScript’s existing prototype-based inheritance. The class syntax is not introducing a new object-oriented inheritance model to JavaScript. JavaScript classes provide a much simpler and clearer syntax to create objects and deal with inheritance. "
 
-Functional Programming
+## Functional Programming
 From [JavaScript Scene](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-functional-programming-7f218c68b3a0), functional programming "is the process of building software by composing pure functions, avoiding shared state, mutable data, and side-effects. Functional programming is declarative rather than imperative, and application state flows through pure functions."
 
 ```javascript
@@ -116,7 +116,7 @@ function g(x) {
 
 x => x * 10;
 ```
-# Procedural Programming
+## Procedural Programming
 JavaScript is a procedural programming language because it is the use of code in a step-wise procedure to develop applications. In another word, the program will execute your code in order. 
 
 # Under the Hood
