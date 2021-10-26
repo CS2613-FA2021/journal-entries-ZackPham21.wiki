@@ -131,8 +131,30 @@ Objects, unlike arrays, are written with curly braces and are written as name:va
 ```Javascript
 const person1= {fn:"Tony", ls:"Bright", age:56};
 ```
+## Class
+The keyword class is used to create a class in JavaScript and the keyword constructor is used to declare the class constructor. Class functions can be created in the same way as normal functions are created in JavaScript.
+```javascript
+class Person{
+    constructor(name,age){
+        this.name = name;
+        this.age = age;
+    }
+    displayDetails(){
+       return this.name + " " + this.name;
+    }
+}
+
+
+let person1 = new person("Jake",27);
+let person2 = new person("Jacob",29);
+
+```
+
+## JavaScript Library
+There are at least 24 JS frameworks, around 83 libraries with over 1.3 million various node package. For example: React.js and Node.js.
+
 # Supported Paradigms
-JavaScript is a multi-paradigm programming language.
+JavaScript is a multi-paradigm programming language. It supports Functional, Object-Oriented programming with Prototypical Inheritance and Procedural programming.
 
 ## Object-oriented programming
 JavaScript is a prototype-based object-oriented language, which means it doesn’t have classes rather it define behaviours using constructor function and then reuses them using the prototype. [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes) has said that "JavaScript classes, introduced in ECMAScript 2015, are primarily syntactical sugar over JavaScript’s existing prototype-based inheritance. The class syntax is not introducing a new object-oriented inheritance model to JavaScript. JavaScript classes provide a much simpler and clearer syntax to create objects and deal with inheritance. "
@@ -150,10 +172,20 @@ function g(x) {
 x => x * 10;
 ```
 ## Procedural Programming
+
+JavaScript can be used for both scripting and programming
+
+
 JavaScript is a procedural programming language because it is the use of code in a step-wise procedure to develop applications. In another word, the program will execute your code in order. 
 
 # Under the Hood
-As the name suggested, JavaScript is a scripting language. This means that the language isn't compiled but rather it is interpreted.
+As the name suggested, JavaScript is a scripting language. This means that the language isn't compiled but rather it is interpreted. There is an interpreter in the browser that reads the JavaScript code, interprets each line, and runs the code.
+
+
+We do not have direct access to memory because it automatically allocates memory when we create objects and frees them when we finish using them. Similarly, every time you assign or change a variable, and every time you create a function, your JavaScript engine will handle assigning memory for you. Once you finish, it will free the memory.
+
+
+JavaScript works well with most other programming languages, making it possible to integrate into a host of different applications. JavaScript can control hardware through host-client, embedded, JavaScript, and Node.js on single-board computers and within a browser. 
 # References:
 https://www.educative.io/edpresso/what-is-a-constructor-in-javascript
 
