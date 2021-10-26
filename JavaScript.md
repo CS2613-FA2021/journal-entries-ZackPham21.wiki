@@ -172,14 +172,13 @@ function g(x) {
 x => x * 10;
 ```
 ## Procedural Programming
-
-JavaScript can be used for both scripting and programming
-
-
 JavaScript is a procedural programming language because it is the use of code in a step-wise procedure to develop applications. In another word, the program will execute your code in order. 
 
 # Under the Hood
 As the name suggested, JavaScript is a scripting language. This means that the language isn't compiled but rather it is interpreted. There is an interpreter in the browser that reads the JavaScript code, interprets each line, and runs the code.
+
+
+JavaScript can be used for both scripting and programming
 
 
 We do not have direct access to memory because it automatically allocates memory when we create objects and frees them when we finish using them. Similarly, every time you assign or change a variable, and every time you create a function, your JavaScript engine will handle assigning memory for you. Once you finish, it will free the memory.
