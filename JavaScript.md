@@ -97,7 +97,40 @@ switch (choice):
 		console.log("Have a great day!");
 }
 ```
+# Data Structures and Libraries
+## String
+Strings are a series of characters and are written with quotes. A single or double quotation mark can be used unlike Java where double quotation marks are for string and single quotation marks are for a letter.
+```JavaScript
+let person1 = "Adam Smith";
+let person2 = 'Jane Doe'
+```
+## Number
+JavaScript has only one type of number and can be written with or without decimals. Therefore, it is more similar to Python than to Java.
+```JavaScript
+let a = 3.14;
+let b = 10;
+let c = 4e6 //4000000
+let d = 4e-6 //0.00004
+```
+Boolean 
+Similar to Java, JavaScript also only has two values: True or False
+```JavaScript
+let x = 1;
+let y = 3;
+let z = 4;
+(x+y == z); //true
+(x-y == z); //false
+let a = true;
+if (a) {
+  console.log("JavaScript!!!");
+}
+```
 
+## Object
+Objects, unlike arrays, are written with curly braces and are written as name:value pairs separated by commas. This is similar to the dictionary that we have used in Python.
+```Javascript
+const person1= {fn:"Tony", ls:"Bright", age:56};
+```
 # Supported Paradigms
 JavaScript is a multi-paradigm programming language.
 
