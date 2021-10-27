@@ -203,6 +203,32 @@ We do not have direct access to memory because it automatically allocates memory
 
 
 JavaScript works well with most other programming languages, making it possible to integrate into a host of different applications. JavaScript can control hardware through host-client, embedded, JavaScript, and Node.js on single-board computers and within a browser. 
+
+
+# Insight
+JavaScript is a language that every programmer should learn at least once in their life. It is very powerful and useful. It is very crucial and below are the pros and cons of the language. 
+## Pros
+* Speed
+  * It is an interpreted language and therefore, it does not need to be compiled, unlike Java.
+* Simplicity
+  * JavaScript is easy to understand and learn. The structure is simple for the users as well as the developers.
+* Popularity
+  * Almost all modern servers use and support JavaScript and so it is seen almost everywhere.
+* Rich Interfaces
+  * JavaScript provides various interfaces to developers for creating catchy web pages.
+* Versatility
+  * JavaScript has libraries for both front-end as well as back-end development. Back-end development uses NodeJS while many libraries help in front-end development like AngularJS, ReactJS, etc.
+
+## Cons
+* Single Inheritance
+  * JavaScript only supports single inheritance and not multiple inheritances.
+* Lack of Debugging Facility
+  * The browser doesn’t show any error, it is difficult for the developer to detect the problem.
+* Client-side Security
+  * JavaScript can easily be used for malicious purposes. Also, it is very easy to place some code into the site that compromises the security of data over the website.
+
+From my experience, JavaScript is very easy to learn since I have learned Java before because the syntax is almost identical. But overall, I would say JavaScript should be the second or third language to learn after Java and Python.
+
 # References:
 https://www.educative.io/edpresso/what-is-a-constructor-in-javascript
 
