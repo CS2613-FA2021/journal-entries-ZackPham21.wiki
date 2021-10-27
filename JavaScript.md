@@ -227,7 +227,8 @@ JavaScript is a language that every programmer should learn at least once in the
 * Client-side Security
   * JavaScript can easily be used for malicious purposes. Also, it is very easy to place some code into the site that compromises the security of data over the website.
 
-From my experience, JavaScript is very easy to learn since I have learned Java before because the syntax is almost identical. But overall, I would say JavaScript should be the second or third language to learn after Java and Python.
+
+**From my experience, JavaScript is very easy to learn since I have learned Java before because the syntax is almost identical. But overall, I would say JavaScript should be the second or third language to learn after Java and Python.**
 
 # References:
 https://www.educative.io/edpresso/what-is-a-constructor-in-javascript
