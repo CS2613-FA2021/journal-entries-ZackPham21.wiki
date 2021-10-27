@@ -149,9 +149,27 @@ let person1 = new person("Jake",27);
 let person2 = new person("Jacob",29);
 
 ```
+## Hashtable
+Hashtables are very similar to dictionaries in Python. Their structure consists of Key:Value pairs in each element of the array. One of the main advantages to hash tables is the use of Keys. Keys are like a more useful index as they can be whatever the programmer wants them to be. In the hash table, the insertion and search operations are very fast irrespective of the size of the data. Hash tables are built using arrays.
+```javascript
+let personAndPhone = {
+   Ben: "5061234567",
+   Grace: "5062345678"
+}
+```
 
 ## JavaScript Library
-There are at least 24 JS frameworks, around 83 libraries with over 1.3 million various node package. For example: React.js and Node.js.
+There are at least 24 JS frameworks, around 83 libraries with over 1.3 million various node package. 
+Some popular JS Libraries: 
+* Node.js
+* jQuery
+* React.js
+* D3.js 
+* Underscore 
+* Lodash 
+* Algolia Places 
+* Anime.js 
+* Animate On Scroll 
 
 # Supported Paradigms
 JavaScript is a multi-paradigm programming language. It supports Functional, Object-Oriented programming with Prototypical Inheritance and Procedural programming.
@@ -178,7 +196,7 @@ JavaScript is a procedural programming language because it is the use of code in
 As the name suggested, JavaScript is a scripting language. This means that the language isn't compiled but rather it is interpreted. There is an interpreter in the browser that reads the JavaScript code, interprets each line, and runs the code.
 
 
-JavaScript can be used for both scripting and programming
+JavaScript can be used for both scripting and programming. Javascript is single-threaded, which means it can execute one thing at a time.
 
 
 We do not have direct access to memory because it automatically allocates memory when we create objects and frees them when we finish using them. Similarly, every time you assign or change a variable, and every time you create a function, your JavaScript engine will handle assigning memory for you. Once you finish, it will free the memory.
@@ -207,3 +225,5 @@ https://www.youtube.com/watch?v=V_Kr9OSfDeU
 https://www.w3schools.com/js/js_json_objects.asp
 
 https://zetcode.com/javascript/jest/
+
+https://www.freecodecamp.org/news/javascript-hash-table-associative-array-hashing-in-js/
