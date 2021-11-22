@@ -21,7 +21,7 @@ The keyword 'cond' is used to create a condition in Racket.
   )
  )
 ```
-In this above example code, the condition is compared between num1 and num2 and check whether they are equalled, if true, it will return true, else, return false. Only talk about the idea, it is similar to any other language. Lastly about cond, there is no keyword `if` in Racket so to add more "if staments" in Racket, you just write another [] and fill codes inside it.
+In this above example code, the condition is compared between num1 and num2 and check whether they are equalled, if true, it will return true, else, return false. Only talk about the idea, it is similar to any other language. Lastly about cond, there is no keyword `if` in Racket so to add more "if statements" in Racket, you just write another [] and fill codes inside it.
 
 ## keyword 'cons'
 This keyword is used to add values to a list or it can be used to append to join two lists together
@@ -74,7 +74,7 @@ A lambda expression creates a function and it is also known for creating anonymo
 I personally do not like the lambda function a.k.a. anonymous function because I am not quite familiar with it. I am still uncomfortable when using it. It makes the code a bit harder to read and I prefer not to use it.
 
 ## use semicolon (;) to comment
-Unlike any other languages like python or Java, Racket use semicolon to comment.
+Unlike any other language like Python or Java, Racket uses a semicolon to comment.
 ```racket
 ;use a single semicolon to comment out a single line
 
@@ -119,7 +119,7 @@ A list can be constructed by chaining together the cons expression or by definin
 (define list1 '(1 2 3 4 5))
 ;or
 (cons 1 (cons 2 (cons 3 (cons 4 (cons 5 null)))))
-; Both will result the same list '(1,2,3,4,5)
+; Both will result in the same list '(1,2,3,4,5)
 ```
 ## Libraries
 Racket uses a combination of language variations and module support to allow users to access different parts of the language and take advantage of other people's code and tools. Every Racket source file begins with a #lang line. The #lang line spec­i­fies what language should be used to inter­pret the source code in the file. There can be only one #lang line per source file. It’s always the first line of code. [Source](https://beautifulracket.com/explainer/lang-line.html)
@@ -132,7 +132,7 @@ Slideshow is a library for creating images. We will have to import the slideshow
 ```
 <img src="https://www.logolynx.com/images/logolynx/a3/a326af1e274d32ab8346f3dd71e5b4c5.jpeg" width="150" height="100">
 
-In my opinion, drawing in Racket is a lot easier than Python and Java. The code is simple, short, easy to understand which overall makes Racket one of the easiest language to draw. Unlike, Racket, JavaFx or Swing are way more complicated.
+In my opinion, drawing in Racket is a lot easier than Python and Java. The code is simple, short, easy to understand which overall makes Racket one of the easiest languages to draw. Unlike, Racket, JavaFx or Swing is way more complicated.
 
 ## #lang racket
 We write this at the beginning of the code to be able to use the racket language.
@@ -142,19 +142,19 @@ We write this at the beginning of the code to be able to use the racket language
 Racket is a multi-paradigm language. It is mainly functional, but it supports imperative, logic, meta, modular, object-oriented and reflective programming. It is a dynamically typed language so you do not declare the type.
 
 ### Functional
-Racket supports functions or definitions that allow us to automate the repetitious parts of our program by standardising inputs, outputs, and how to get from one to the other.
+Racket supports functions or definitions that allow us to automate the repetitious parts of our program by standardizing inputs, outputs, and how to get from one to the other.
 
 ### Procedural
 Racket is a procedural language because it executes a code line by line and we must specify how the code should do it.
 
 ### Object-Oriented
-Racket supports objects and all the higher level object extensibilty that most modern programming languages have: inheritance, polymorphism, and abstraction.
+Racket supports objects and all the higher-level object extensibility that most modern programming languages have: inheritance, polymorphism, and abstraction.
 
 # Under-the-hood
-Racket is a dialect of Lisp and it is descended from Scheme. Although Racket can be compiled, it is considered a scripting language. Racket can be run interactively, where it's compiled automatically and on the fly, or it can be compiled before hand, using tools like raco with the make command. When Racket is compiled, it generates a .zo file where the bytecode of the program is stored. Racket, with raco, also has the ability to be compiled into executable code using the command raco exe. It embeds the code and the libraries that it requires into an executable that can be run on Windows, Mac OS and Unix machines. Racket is good at interfacing with other machines. There is also added functionality in Racket to create and expand on the language, as well as work with other languages, like compiling and running them. Racket uses both malloc and allocation functions provided by a garbage collector.
+Racket is a dialect of Lisp and it is descended from Scheme. Although Racket can be compiled, it is considered a scripting language. Racket can be run interactively, where it's compiled automatically and on the fly, or it can be compiled beforehand, using tools like raco with the make command. When Racket is compiled, it generates a .zo file where the bytecode of the program is stored. Racket, with raco, also has the ability to be compiled into executable code using the command raco exe. It embeds the code and the libraries that it requires into an executable that can be run on Windows, Mac OS and Unix machines. Racket is good at interfacing with other machines. There is also added functionality in Racket to create and expand on the language, as well as work with other languages, like compiling and running them. Racket uses both malloc and allocation functions provided by a garbage collector.
 
-#Opinion
-I, personally, do not find Racket is any more helpful than other languages like Python or Java just because the syntax is so different. But don't get me wrong, it is a very interesting language to learn . I don't think I will use this language much in the future because other languages can do similar things but the syntax is a lot more simple and more visually appealling. 
+# Opinion
+I, personally, do not find Racket is any more helpful than other languages like Python or Java just because the syntax is so different. But don't get me wrong, it is a very interesting language to learn. I don't think I will use this language much in the future because other languages can do similar things but the syntax is a lot more simple and more visually appealing. 
 
 # Reference 
 https://docs.racket-lang.org/plait/lambda-tutorial.html
