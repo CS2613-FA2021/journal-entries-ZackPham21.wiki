@@ -30,7 +30,7 @@ This keyword is used to add values to a list or it can be used to append to join
 ;or 
 (cons '(1,2) '(3,4)) ; '(1,2,3,4)
 ```
-#No looping. Only recursion.
+## No looping. Only recursion.
 In Racket, looping can only be achieved by doing recursion. When looping, the function is basically calling itself over and over again until meeting a certain condition.
 ```racket
 (define (sum lst)
