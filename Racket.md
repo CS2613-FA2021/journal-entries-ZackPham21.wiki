@@ -85,6 +85,33 @@ a block of codes
 |#
 ```
 
+## Read XML file
+Below is an example code to read an XML file.
+```racket
+(require xml)
+(require xml/path)
+(require rackunit)
+
+;Loads the data and converts it to an X-expr
+(define (load-xexpr path)
+ (define cleaner (eliminate-whitespace '(property) not))
+ (xml->xexpr (cleaner (document-element (read-xml/document (open-input-file path))))))
+
+;Binds test1 to the X-expr.
+;reading an XML file named test1
+(define test1 (load-xexpr "test1.xml"))
+```
+In the above code, I import various packages like XML, xml/path, and rackunit. It then read the XML document and then calls the cleaner function. It then converts document content into an X-expression, using permissive-xexprs to determine if foreign objects are allowed. [Source](https://docs.racket-lang.org/xml/index.html#%28def._%28%28lib._xml%2Fmain..rkt%29._xml-~3exexpr%29%29)
+
+## Use 'se-path*/list'
+To extract information from the file, we can use 'se-path*/list'
+```racket
+;return all entries from a playlist in test1.xml
+(se-path*/list '(playlist) test1)  
+;Terminal: '((entry ((in "6") (out "152") (producer "1"))))
+```
+In the above code, we extract all of the resources from a playlist and put them into a list.
+
 # Data Structures and Libraries
 ## List
 A list can be constructed by chaining together the cons expression or by defining them as a single quote ' followed by the elements in parentheses. 
@@ -137,3 +164,5 @@ https://docs.racket-lang.org/guide/Pairs__Lists__and_Racket_Syntax.html
 https://docs.racket-lang.org/slideshow/
 
 https://beautifulracket.com/explainer/lang-line.html
+
+https://docs.racket-lang.org/xml/index.html#%28def._%28%28lib._xml%2Fmain..rkt%29._xml-~3exexpr%29%29
