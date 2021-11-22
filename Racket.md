@@ -86,13 +86,13 @@ a block of codes
 ```
 
 # Data Structures and Libraries
-##List
+## List
 A list can be constructed by chaining together the cons expression or by defining them as a single quote ' followed by the elements in parentheses. 
 ```racket
 (define list1 '(1 2 3 4 5))
 ;or
 (cons 1 (cons 2 (cons 3 (cons 4 (cons 5 null)))))
-;Both will result the same list '(1,2,3,4,5)
+; Both will result the same list '(1,2,3,4,5)
 ```
 ## Libraries
 Racket uses a combination of language variations and module support to allow users to access different parts of the language and take advantage of other people's code and tools. Every Racket source file begins with a #lang line. The #lang line spec­i­fies what language should be used to inter­pret the source code in the file. There can be only one #lang line per source file. It’s always the first line of code. [Source](https://beautifulracket.com/explainer/lang-line.html)
